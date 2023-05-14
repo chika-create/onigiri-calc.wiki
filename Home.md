@@ -1,1 +1,1 @@
-Welcome to the onigiri-calc wiki!
+- [コンポーネント設計](https://github.com/chika-create/onigiri-calc/wiki/%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%E8%A8%AD%E8%A8%88)
