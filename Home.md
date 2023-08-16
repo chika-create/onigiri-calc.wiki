@@ -8,11 +8,17 @@
 # やりたいことリスト
 - [コミットリンター導入](https://commitlint.js.org/#/)
 - jest
-- storybook
-- readme編集
+- readme 編集
 - おにぎり表を作る
-- type宣言をまとめて外に出す
+- type 宣言をまとめて外に出す
 - コンポーネントの読み込みを図解
+
+# そのうちやりたい
+- storybook
+- Figma で UI 作って、カラーなりフォントなりスペースをコレクション管理
+- デザイントークン
+- Figma と storybook を連携
+- アクセシビリティの規定を決めて適用
 - zenn に記事を公開
 
 # wiki とかとか
