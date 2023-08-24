@@ -30,6 +30,7 @@
 - デザイントークン
 - Figma と storybook を連携
 - アクセシビリティの規定を決めて適用
+- [アクセシビリティチェック](https://www.mitsue.co.jp/service/accessibility/axe_monitor.html)
 - zenn に記事を公開
 
 # wiki とかとか
