@@ -28,6 +28,8 @@
 
 ## 優先度： low
 - Figma で UI 作って、カラーなりフォントなりスペースをコレクション管理
+- カラーパレットを作る
+  - [「Ameba」15年の負債を払拭するカラーパレットのメソッド](https://developers.cyberagent.co.jp/blog/archives/26754/)
 - デザイントークン
 - Figma と storybook を連携
 - アクセシビリティの規定を決めて適用
