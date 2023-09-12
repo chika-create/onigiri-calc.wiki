@@ -53,3 +53,4 @@
 # 参考資料とか
 - [良いコードとは何か](https://speakerdeck.com/moriatsushi/liang-ikodotohahe-ka-enziniaxin-zu-yan-xiu-suraidogong-kai)
 - [リファクタリングについて](https://github.com/arinomurakumo/circle-reading-refactoring/blob/fe785055ed10cd6f6218e48d419da604fb7941cc/src/episode-2/README.md)
+- [smartHRデザインシステム](https://smarthr.design/)
