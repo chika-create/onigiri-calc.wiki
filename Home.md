@@ -13,6 +13,7 @@
 - 導入
   - [コミットリンター](https://commitlint.js.org/#/)
   - jest
+  - hskey
 - その他
   - readme 編集
   - React Dev Tool を入れて使ってみる
