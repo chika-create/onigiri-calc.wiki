@@ -9,7 +9,7 @@
 - 利用規約とかのナビゲーションにMUIを適用
 - 利用規約とかのヘッダーにホームに戻るリンクを掲載
 - vercel の staging 環境を整備
-- vercel のURLをshika_toolz/onigiriCalcに変える
+- vercel の URL を`shika_toolz/onigiriCalc/`に変える
 
 ## 優先度： middle
 - 導入
