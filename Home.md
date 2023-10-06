@@ -45,6 +45,8 @@
 - [アクセシビリティチェック](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)
   - [使い方](https://a11y-guidelines.freee.co.jp/explanations/axe.html)
 - zenn に記事を公開
+- サスペンスコンポーネントを導入検討
+  - ローディングなどなど
 
 # wiki とかとか
 - [コンポーネント設計](https://github.com/chika-create/onigiri-calc/wiki/%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%E8%A8%AD%E8%A8%88)
@@ -64,6 +66,3 @@
 ## その他
 - [良いコードとは何か](https://speakerdeck.com/moriatsushi/liang-ikodotohahe-ka-enziniaxin-zu-yan-xiu-suraidogong-kai)
 - [リファクタリングについて](https://github.com/arinomurakumo/circle-reading-refactoring/blob/fe785055ed10cd6f6218e48d419da604fb7941cc/src/episode-2/README.md)
-
-- サスペンスコンポーネントを導入検討
-  - ローディングなどなど
