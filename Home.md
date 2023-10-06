@@ -54,10 +54,16 @@
 - [コミットメッセージ規則](https://github.com/chika-create/onigiri-calc/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E5%89%87)
 
 # 参考資料とか
-- [良いコードとは何か](https://speakerdeck.com/moriatsushi/liang-ikodotohahe-ka-enziniaxin-zu-yan-xiu-suraidogong-kai)
-- [リファクタリングについて](https://github.com/arinomurakumo/circle-reading-refactoring/blob/fe785055ed10cd6f6218e48d419da604fb7941cc/src/episode-2/README.md)
+
+## デザインシステム
+- [spindle（ameba）](https://spindle.ameba.design/)
+- [デジタル庁](https://www.digital.go.jp/policies/servicedesign/designsystem)
 - [smartHRデザインシステム](https://smarthr.design/)
 - [Figma によるデザインシステム入門](https://zenn.dev/ignorant_kenji/books/introduction-to-design-systems)
+
+## その他
+- [良いコードとは何か](https://speakerdeck.com/moriatsushi/liang-ikodotohahe-ka-enziniaxin-zu-yan-xiu-suraidogong-kai)
+- [リファクタリングについて](https://github.com/arinomurakumo/circle-reading-refactoring/blob/fe785055ed10cd6f6218e48d419da604fb7941cc/src/episode-2/README.md)
 
 - サスペンスコンポーネントを導入検討
   - ローディングなどなど
