@@ -72,3 +72,5 @@
 src/hooks/カスタムフック入る
 src/lib/ヘルパー関数
 src/util/汎用性の特に高いコード
+
+default exportはつけない方がいい
