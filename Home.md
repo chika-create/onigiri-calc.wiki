@@ -76,3 +76,5 @@ src/util/汎用性の特に高いコード
 default exportはつけない方がいい
 
 [favicon作成について](https://sdesignlabo.com/web/favicon/#%E3%83%9E%E3%83%AB%E3%83%81%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3ico%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
+
+ご利用は自己責任で、とフッターに明記する
