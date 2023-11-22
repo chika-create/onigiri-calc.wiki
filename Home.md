@@ -83,3 +83,10 @@ default exportはつけない方がいい
 {…props}
 
 propsのチャレンジ問題をやる
+
+アニメーションの参考
+https://www.ga-tech.co.jp/recruit/newgraduate/
+https://i-couleur.co.jp/recruit/
+https://recruit.openhouse-group.com/new-graduate/
+https://www.mizuho-fg.co.jp/saiyou/index.html
+https://recruit.kokuyo.co.jp/
