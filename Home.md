@@ -92,3 +92,6 @@ https://i-couleur.co.jp/recruit/
 https://recruit.openhouse-group.com/new-graduate/
 https://www.mizuho-fg.co.jp/saiyou/index.html
 https://recruit.kokuyo.co.jp/
+
+新しくUI設計する時に考えること
+- OOUI
