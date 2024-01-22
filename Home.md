@@ -95,3 +95,5 @@ https://recruit.kokuyo.co.jp/
 
 新しくUI設計する時に考えること
 - OOUI
+
+git grep "検索ワード" | cut -f1 -d ':' | sort | uniq -c
