@@ -97,3 +97,6 @@ https://recruit.kokuyo.co.jp/
 - OOUI
 
 git grep "検索ワード" | cut -f1 -d ':' | sort | uniq -c
+
+これインストールする
+https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
